@@ -33,7 +33,6 @@ yarn-error.log*
 
 # local env files
 .env*.local
-.env
 
 # pakage files
 package-lock
@@ -46,3 +45,4 @@ yarn.lock
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+config.bat
